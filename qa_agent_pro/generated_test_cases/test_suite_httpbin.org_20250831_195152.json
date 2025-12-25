@@ -1,0 +1,120 @@
+{
+  "generation_timestamp": "2025-08-31T19:51:52.818563",
+  "base_url": "https://httpbin.org",
+  "analysis_summary": {
+    "total_pages_analyzed": 1,
+    "total_forms_found": 0,
+    "total_api_endpoints": 1,
+    "interactive_elements_count": 0,
+    "dynamic_content_areas": 0,
+    "testable_areas": [
+      {
+        "type": "api",
+        "description": "API endpoint: https://httpbin.org/spec.json",
+        "test_types": [
+          "api",
+          "performance",
+          "security"
+        ],
+        "priority": "medium"
+      }
+    ]
+  },
+  "test_cases": {
+    "functional": [],
+    "ui": [
+      {
+        "id": "UI_PAGE_LOAD_1",
+        "title": "Page Load Test - httpbin.org",
+        "description": "Verify page loads correctly and displays all elements",
+        "type": "ui",
+        "priority": "high",
+        "steps": [
+          "Navigate to https://httpbin.org",
+          "Wait for page to fully load",
+          "Verify page title is correct",
+          "Verify main elements are visible"
+        ],
+        "expected_result": "Page loads successfully with title: httpbin.org",
+        "page_url": "https://httpbin.org"
+      },
+      {
+        "id": "UI_INTERACTIVE_2",
+        "title": "Interactive Elements Test - httpbin.org",
+        "description": "Test all interactive elements are functional",
+        "type": "ui",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://httpbin.org",
+          "Locate all interactive elements",
+          "Test button clicks, dropdown selections",
+          "Verify elements respond correctly"
+        ],
+        "expected_result": "All interactive elements function properly",
+        "page_url": "https://httpbin.org",
+        "elements_count": 12
+      }
+    ],
+    "api": [
+      {
+        "id": "API_AVAILABILITY_1",
+        "title": "API Endpoint Availability - https://httpbin.org/spec.json",
+        "description": "Verify API endpoint is accessible and responds",
+        "type": "api",
+        "priority": "high",
+        "steps": [
+          "Send GET request to https://httpbin.org/spec.json",
+          "Check response status code",
+          "Verify response format",
+          "Check response time"
+        ],
+        "expected_result": "API endpoint responds with valid status code",
+        "endpoint": "https://httpbin.org/spec.json",
+        "method": "GET"
+      },
+      {
+        "id": "API_RESPONSE_1",
+        "title": "API Response Validation - https://httpbin.org/spec.json",
+        "description": "Validate API response structure and data types",
+        "type": "api",
+        "priority": "medium",
+        "steps": [
+          "Send request to https://httpbin.org/spec.json",
+          "Parse response JSON",
+          "Validate response schema",
+          "Check data types and required fields"
+        ],
+        "expected_result": "API response has valid structure and data types",
+        "endpoint": "https://httpbin.org/spec.json",
+        "method": "GET"
+      }
+    ],
+    "security": [],
+    "performance": [
+      {
+        "id": "PERF_LOAD_1",
+        "title": "Page Load Performance - httpbin.org",
+        "description": "Measure page load performance metrics",
+        "type": "performance",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://httpbin.org",
+          "Measure time to first byte (TTFB)",
+          "Measure first contentful paint (FCP)",
+          "Measure largest contentful paint (LCP)",
+          "Measure cumulative layout shift (CLS)"
+        ],
+        "expected_result": "Page loads within acceptable performance thresholds",
+        "page_url": "https://httpbin.org",
+        "performance_thresholds": {
+          "ttfb": "< 200ms",
+          "fcp": "< 1.8s",
+          "lcp": "< 2.5s",
+          "cls": "< 0.1"
+        }
+      }
+    ]
+  },
+  "total_test_cases": 5,
+  "execution_estimates": {}
+}

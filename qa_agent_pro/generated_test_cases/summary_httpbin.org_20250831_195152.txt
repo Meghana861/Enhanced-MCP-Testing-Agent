@@ -1,0 +1,19 @@
+Test Suite Summary for https://httpbin.org
+Generated on: 2025-08-31T19:51:52.818563
+Total Test Cases: 5
+
+FUNCTIONAL TESTS: 0
+
+UI TESTS: 2
+  - UI_PAGE_LOAD_1: Page Load Test - httpbin.org
+  - UI_INTERACTIVE_2: Interactive Elements Test - httpbin.org
+
+API TESTS: 2
+  - API_AVAILABILITY_1: API Endpoint Availability - https://httpbin.org/spec.json
+  - API_RESPONSE_1: API Response Validation - https://httpbin.org/spec.json
+
+SECURITY TESTS: 0
+
+PERFORMANCE TESTS: 1
+  - PERF_LOAD_1: Page Load Performance - httpbin.org
+

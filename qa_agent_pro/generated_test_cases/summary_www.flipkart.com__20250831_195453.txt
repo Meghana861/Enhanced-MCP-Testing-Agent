@@ -1,0 +1,128 @@
+Test Suite Summary for https://www.flipkart.com/
+Generated on: 2025-08-31T19:54:53.283299
+Total Test Cases: 114
+
+FUNCTIONAL TESTS: 43
+  - FUNC_FORM_1_POSITIVE: Form Submission - Valid Data (Form 1)
+  - FUNC_FORM_1_BOUNDARY: Form Submission - Boundary Values (Form 1)
+  - FUNC_FORM_2_POSITIVE: Form Submission - Valid Data (Form 2)
+  - FUNC_FORM_2_BOUNDARY: Form Submission - Boundary Values (Form 2)
+  - FUNC_FORM_3_POSITIVE: Form Submission - Valid Data (Form 3)
+  - FUNC_FORM_3_BOUNDARY: Form Submission - Boundary Values (Form 3)
+  - FUNC_FORM_4_POSITIVE: Form Submission - Valid Data (Form 4)
+  - FUNC_FORM_4_BOUNDARY: Form Submission - Boundary Values (Form 4)
+  - FUNC_FORM_5_POSITIVE: Form Submission - Valid Data (Form 5)
+  - FUNC_FORM_5_BOUNDARY: Form Submission - Boundary Values (Form 5)
+  - FUNC_FORM_6_POSITIVE: Form Submission - Valid Data (Form 6)
+  - FUNC_FORM_6_BOUNDARY: Form Submission - Boundary Values (Form 6)
+  - FUNC_FORM_7_POSITIVE: Form Submission - Valid Data (Form 7)
+  - FUNC_FORM_7_BOUNDARY: Form Submission - Boundary Values (Form 7)
+  - FUNC_FORM_8_POSITIVE: Form Submission - Valid Data (Form 8)
+  - FUNC_FORM_8_BOUNDARY: Form Submission - Boundary Values (Form 8)
+  - FUNC_FORM_9_POSITIVE: Form Submission - Valid Data (Form 9)
+  - FUNC_FORM_9_BOUNDARY: Form Submission - Boundary Values (Form 9)
+  - FUNC_FORM_10_POSITIVE: Form Submission - Valid Data (Form 10)
+  - FUNC_FORM_10_BOUNDARY: Form Submission - Boundary Values (Form 10)
+  - FUNC_FORM_11_POSITIVE: Form Submission - Valid Data (Form 11)
+  - FUNC_FORM_11_BOUNDARY: Form Submission - Boundary Values (Form 11)
+  - FUNC_FORM_12_POSITIVE: Form Submission - Valid Data (Form 12)
+  - FUNC_FORM_12_BOUNDARY: Form Submission - Boundary Values (Form 12)
+  - FUNC_FORM_13_POSITIVE: Form Submission - Valid Data (Form 13)
+  - FUNC_FORM_13_BOUNDARY: Form Submission - Boundary Values (Form 13)
+  - FUNC_FORM_14_POSITIVE: Form Submission - Valid Data (Form 14)
+  - FUNC_FORM_14_BOUNDARY: Form Submission - Boundary Values (Form 14)
+  - FUNC_FORM_15_POSITIVE: Form Submission - Valid Data (Form 15)
+  - FUNC_FORM_15_BOUNDARY: Form Submission - Boundary Values (Form 15)
+  - FUNC_FORM_16_POSITIVE: Form Submission - Valid Data (Form 16)
+  - FUNC_FORM_16_BOUNDARY: Form Submission - Boundary Values (Form 16)
+  - FUNC_FORM_17_POSITIVE: Form Submission - Valid Data (Form 17)
+  - FUNC_FORM_17_BOUNDARY: Form Submission - Boundary Values (Form 17)
+  - FUNC_FORM_18_POSITIVE: Form Submission - Valid Data (Form 18)
+  - FUNC_FORM_18_BOUNDARY: Form Submission - Boundary Values (Form 18)
+  - FUNC_FORM_19_POSITIVE: Form Submission - Valid Data (Form 19)
+  - FUNC_FORM_19_BOUNDARY: Form Submission - Boundary Values (Form 19)
+  - FUNC_FORM_20_POSITIVE: Form Submission - Valid Data (Form 20)
+  - FUNC_FORM_20_BOUNDARY: Form Submission - Boundary Values (Form 20)
+  - FUNC_FORM_21_POSITIVE: Form Submission - Valid Data (Form 21)
+  - FUNC_FORM_21_NEGATIVE_EMPTY: Form Submission - Empty Required Fields (Form 21)
+  - FUNC_FORM_21_BOUNDARY: Form Submission - Boundary Values (Form 21)
+
+UI TESTS: 12
+  - UI_PAGE_LOAD_1: Page Load Test - 4g Mobile Phones: Online at Best Prices and Offers in India 31-Aug-25
+  - UI_INTERACTIVE_2: Interactive Elements Test - 4g Mobile Phones: Online at Best Prices and Offers in India 31-Aug-25
+  - UI_PAGE_LOAD_3: Page Load Test - Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!
+  - UI_INTERACTIVE_4: Interactive Elements Test - Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!
+  - UI_PAGE_LOAD_5: Page Load Test - Sony TV - Sony Televisions Online At Flipkart
+  - UI_INTERACTIVE_6: Interactive Elements Test - Sony TV - Sony Televisions Online At Flipkart
+  - UI_PAGE_LOAD_7: Page Load Test - Samsung Galaxy S25 Edge 5G ( 256 GB Storage, 12 GB RAM ) Online at Best Price On Flipkart.com
+  - UI_INTERACTIVE_8: Interactive Elements Test - Samsung Galaxy S25 Edge 5G ( 256 GB Storage, 12 GB RAM ) Online at Best Price On Flipkart.com
+  - UI_PAGE_LOAD_9: Page Load Test - Tops Starts Rs.102 Online | Free Shipping
+  - UI_INTERACTIVE_10: Interactive Elements Test - Tops Starts Rs.102 Online | Free Shipping
+  - UI_PAGE_LOAD_11: Page Load Test - Flight bookings, Cheap flights, Lowest Air tickets at Flipkart.com
+  - UI_INTERACTIVE_12: Interactive Elements Test - Flight bookings, Cheap flights, Lowest Air tickets at Flipkart.com
+
+API TESTS: 14
+  - API_AVAILABILITY_1: API Endpoint Availability - https://2.rome.api.flipkart.com/api/4/page/fetch
+  - API_RESPONSE_1: API Response Validation - https://2.rome.api.flipkart.com/api/4/page/fetch
+  - API_AVAILABILITY_2: API Endpoint Availability - https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json
+  - API_RESPONSE_2: API Response Validation - https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json
+  - API_AVAILABILITY_3: API Endpoint Availability - https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch
+  - API_RESPONSE_3: API Response Validation - https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch
+  - API_AVAILABILITY_4: API Endpoint Availability - https://2.rome.api.flipkart.com/api/1/connekt/push/callback
+  - API_RESPONSE_4: API Response Validation - https://2.rome.api.flipkart.com/api/1/connekt/push/callback
+  - API_AVAILABILITY_5: API Endpoint Availability - https://1.rome.api.flipkart.com/api/1/connekt/push/callback
+  - API_RESPONSE_5: API Response Validation - https://1.rome.api.flipkart.com/api/1/connekt/push/callback
+  - API_AVAILABILITY_6: API Endpoint Availability - https://2.rome.api.flipkart.com/api/2/flights/auto-suggest?query=
+  - API_RESPONSE_6: API Response Validation - https://2.rome.api.flipkart.com/api/2/flights/auto-suggest?query=
+  - API_AVAILABILITY_7: API Endpoint Availability - https://httpbin.org/spec.json
+  - API_RESPONSE_7: API Response Validation - https://httpbin.org/spec.json
+
+SECURITY TESTS: 39
+  - SEC_XSS_FORM_1: XSS Prevention Test - Form 1
+  - SEC_XSS_FORM_2: XSS Prevention Test - Form 2
+  - SEC_XSS_FORM_3: XSS Prevention Test - Form 3
+  - SEC_XSS_FORM_4: XSS Prevention Test - Form 4
+  - SEC_XSS_FORM_5: XSS Prevention Test - Form 5
+  - SEC_XSS_FORM_6: XSS Prevention Test - Form 6
+  - SEC_XSS_FORM_7: XSS Prevention Test - Form 7
+  - SEC_XSS_FORM_8: XSS Prevention Test - Form 8
+  - SEC_XSS_FORM_9: XSS Prevention Test - Form 9
+  - SEC_XSS_FORM_10: XSS Prevention Test - Form 10
+  - SEC_XSS_FORM_11: XSS Prevention Test - Form 11
+  - SEC_XSS_FORM_12: XSS Prevention Test - Form 12
+  - SEC_XSS_FORM_13: XSS Prevention Test - Form 13
+  - SEC_XSS_FORM_14: XSS Prevention Test - Form 14
+  - SEC_XSS_FORM_15: XSS Prevention Test - Form 15
+  - SEC_XSS_FORM_16: XSS Prevention Test - Form 16
+  - SEC_XSS_FORM_17: XSS Prevention Test - Form 17
+  - SEC_XSS_FORM_18: XSS Prevention Test - Form 18
+  - SEC_XSS_FORM_19: XSS Prevention Test - Form 19
+  - SEC_XSS_FORM_20: XSS Prevention Test - Form 20
+  - SEC_XSS_FORM_21: XSS Prevention Test - Form 21
+  - SEC_SQLi_FORM_1: SQL Injection Test - Form 1
+  - SEC_SQLi_FORM_2: SQL Injection Test - Form 2
+  - SEC_SQLi_FORM_3: SQL Injection Test - Form 3
+  - SEC_SQLi_FORM_5: SQL Injection Test - Form 5
+  - SEC_SQLi_FORM_6: SQL Injection Test - Form 6
+  - SEC_SQLi_FORM_7: SQL Injection Test - Form 7
+  - SEC_SQLi_FORM_8: SQL Injection Test - Form 8
+  - SEC_SQLi_FORM_9: SQL Injection Test - Form 9
+  - SEC_SQLi_FORM_10: SQL Injection Test - Form 10
+  - SEC_SQLi_FORM_12: SQL Injection Test - Form 12
+  - SEC_SQLi_FORM_13: SQL Injection Test - Form 13
+  - SEC_SQLi_FORM_14: SQL Injection Test - Form 14
+  - SEC_SQLi_FORM_15: SQL Injection Test - Form 15
+  - SEC_SQLi_FORM_16: SQL Injection Test - Form 16
+  - SEC_SQLi_FORM_17: SQL Injection Test - Form 17
+  - SEC_SQLi_FORM_19: SQL Injection Test - Form 19
+  - SEC_SQLi_FORM_20: SQL Injection Test - Form 20
+  - SEC_SQLi_FORM_21: SQL Injection Test - Form 21
+
+PERFORMANCE TESTS: 6
+  - PERF_LOAD_1: Page Load Performance - 4g Mobile Phones: Online at Best Prices and Offers in India 31-Aug-25
+  - PERF_LOAD_2: Page Load Performance - Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!
+  - PERF_LOAD_3: Page Load Performance - Sony TV - Sony Televisions Online At Flipkart
+  - PERF_LOAD_4: Page Load Performance - Samsung Galaxy S25 Edge 5G ( 256 GB Storage, 12 GB RAM ) Online at Best Price On Flipkart.com
+  - PERF_LOAD_5: Page Load Performance - Tops Starts Rs.102 Online | Free Shipping
+  - PERF_LOAD_6: Page Load Performance - Flight bookings, Cheap flights, Lowest Air tickets at Flipkart.com
+

@@ -1,0 +1,60 @@
+Test Suite Summary for https://www.flipkart.com/
+Generated on: 2025-08-31T20:13:46.036091
+Total Test Cases: 46
+
+FUNCTIONAL TESTS: 14
+  - FUNC_FORM_1_POSITIVE: Form Submission - Valid Data (Form 1)
+  - FUNC_FORM_1_BOUNDARY: Form Submission - Boundary Values (Form 1)
+  - FUNC_FORM_2_POSITIVE: Form Submission - Valid Data (Form 2)
+  - FUNC_FORM_2_BOUNDARY: Form Submission - Boundary Values (Form 2)
+  - FUNC_FORM_3_POSITIVE: Form Submission - Valid Data (Form 3)
+  - FUNC_FORM_3_BOUNDARY: Form Submission - Boundary Values (Form 3)
+  - FUNC_FORM_4_POSITIVE: Form Submission - Valid Data (Form 4)
+  - FUNC_FORM_4_BOUNDARY: Form Submission - Boundary Values (Form 4)
+  - FUNC_FORM_5_POSITIVE: Form Submission - Valid Data (Form 5)
+  - FUNC_FORM_5_BOUNDARY: Form Submission - Boundary Values (Form 5)
+  - FUNC_FORM_6_POSITIVE: Form Submission - Valid Data (Form 6)
+  - FUNC_FORM_6_BOUNDARY: Form Submission - Boundary Values (Form 6)
+  - FUNC_FORM_7_POSITIVE: Form Submission - Valid Data (Form 7)
+  - FUNC_FORM_7_BOUNDARY: Form Submission - Boundary Values (Form 7)
+
+UI TESTS: 8
+  - UI_PAGE_LOAD_1: Page Load Test - Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!
+  - UI_INTERACTIVE_2: Interactive Elements Test - Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!
+  - UI_PAGE_LOAD_3: Page Load Test - Dettol Soap - Buy Dettol Soaps Online at Best Prices In India | Flipkart.com
+  - UI_INTERACTIVE_4: Interactive Elements Test - Dettol Soap - Buy Dettol Soaps Online at Best Prices In India | Flipkart.com
+  - UI_PAGE_LOAD_5: Page Load Test - Cotton Simple Blouse Designs - Buy Cotton Simple Blouse Designs online at Best Prices in India | Flipkart.com
+  - UI_INTERACTIVE_6: Interactive Elements Test - Cotton Simple Blouse Designs - Buy Cotton Simple Blouse Designs online at Best Prices in India | Flipkart.com
+  - UI_PAGE_LOAD_7: Page Load Test - Buy Homeopathy Medicines Online From Flipkart | Free Shipping 31-Aug-25
+  - UI_INTERACTIVE_8: Interactive Elements Test - Buy Homeopathy Medicines Online From Flipkart | Free Shipping 31-Aug-25
+
+API TESTS: 6
+  - API_AVAILABILITY_1: API Endpoint Availability - https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch
+  - API_RESPONSE_1: API Response Validation - https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch
+  - API_AVAILABILITY_2: API Endpoint Availability - https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json
+  - API_RESPONSE_2: API Response Validation - https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json
+  - API_AVAILABILITY_3: API Endpoint Availability - https://2.rome.api.flipkart.com/api/1/connekt/push/callback
+  - API_RESPONSE_3: API Response Validation - https://2.rome.api.flipkart.com/api/1/connekt/push/callback
+
+SECURITY TESTS: 14
+  - SEC_XSS_FORM_1: XSS Prevention Test - Form 1
+  - SEC_XSS_FORM_2: XSS Prevention Test - Form 2
+  - SEC_XSS_FORM_3: XSS Prevention Test - Form 3
+  - SEC_XSS_FORM_4: XSS Prevention Test - Form 4
+  - SEC_XSS_FORM_5: XSS Prevention Test - Form 5
+  - SEC_XSS_FORM_6: XSS Prevention Test - Form 6
+  - SEC_XSS_FORM_7: XSS Prevention Test - Form 7
+  - SEC_SQLi_FORM_1: SQL Injection Test - Form 1
+  - SEC_SQLi_FORM_2: SQL Injection Test - Form 2
+  - SEC_SQLi_FORM_3: SQL Injection Test - Form 3
+  - SEC_SQLi_FORM_4: SQL Injection Test - Form 4
+  - SEC_SQLi_FORM_5: SQL Injection Test - Form 5
+  - SEC_SQLi_FORM_6: SQL Injection Test - Form 6
+  - SEC_SQLi_FORM_7: SQL Injection Test - Form 7
+
+PERFORMANCE TESTS: 4
+  - PERF_LOAD_1: Page Load Performance - Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!
+  - PERF_LOAD_2: Page Load Performance - Dettol Soap - Buy Dettol Soaps Online at Best Prices In India | Flipkart.com
+  - PERF_LOAD_3: Page Load Performance - Cotton Simple Blouse Designs - Buy Cotton Simple Blouse Designs online at Best Prices in India | Flipkart.com
+  - PERF_LOAD_4: Page Load Performance - Buy Homeopathy Medicines Online From Flipkart | Free Shipping 31-Aug-25
+

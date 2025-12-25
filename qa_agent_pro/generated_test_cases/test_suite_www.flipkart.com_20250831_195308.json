@@ -1,0 +1,1157 @@
+{
+  "generation_timestamp": "2025-08-31T19:53:08.326378",
+  "base_url": "https://www.flipkart.com",
+  "analysis_summary": {
+    "total_pages_analyzed": 5,
+    "total_forms_found": 7,
+    "total_api_endpoints": 4,
+    "interactive_elements_count": 0,
+    "dynamic_content_areas": 0,
+    "testable_areas": [
+      {
+        "type": "form",
+        "description": "Form with 6 fields",
+        "test_types": [
+          "functional",
+          "validation",
+          "security"
+        ],
+        "priority": "high"
+      },
+      {
+        "type": "form",
+        "description": "Form with 6 fields",
+        "test_types": [
+          "functional",
+          "validation",
+          "security"
+        ],
+        "priority": "high"
+      },
+      {
+        "type": "form",
+        "description": "Form with 6 fields",
+        "test_types": [
+          "functional",
+          "validation",
+          "security"
+        ],
+        "priority": "high"
+      },
+      {
+        "type": "form",
+        "description": "Form with 0 fields",
+        "test_types": [
+          "functional",
+          "validation",
+          "security"
+        ],
+        "priority": "high"
+      },
+      {
+        "type": "form",
+        "description": "Form with 1 fields",
+        "test_types": [
+          "functional",
+          "validation",
+          "security"
+        ],
+        "priority": "high"
+      },
+      {
+        "type": "form",
+        "description": "Form with 6 fields",
+        "test_types": [
+          "functional",
+          "validation",
+          "security"
+        ],
+        "priority": "high"
+      },
+      {
+        "type": "form",
+        "description": "Form with 6 fields",
+        "test_types": [
+          "functional",
+          "validation",
+          "security"
+        ],
+        "priority": "high"
+      },
+      {
+        "type": "api",
+        "description": "API endpoint: https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json",
+        "test_types": [
+          "api",
+          "performance",
+          "security"
+        ],
+        "priority": "medium"
+      },
+      {
+        "type": "api",
+        "description": "API endpoint: https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch",
+        "test_types": [
+          "api",
+          "performance",
+          "security"
+        ],
+        "priority": "medium"
+      },
+      {
+        "type": "api",
+        "description": "API endpoint: https://httpbin.org/spec.json",
+        "test_types": [
+          "api",
+          "performance",
+          "security"
+        ],
+        "priority": "medium"
+      },
+      {
+        "type": "api",
+        "description": "API endpoint: https://1.rome.api.flipkart.com/api/1/connekt/push/callback",
+        "test_types": [
+          "api",
+          "performance",
+          "security"
+        ],
+        "priority": "medium"
+      }
+    ]
+  },
+  "test_cases": {
+    "functional": [
+      {
+        "id": "FUNC_FORM_1_POSITIVE",
+        "title": "Form Submission - Valid Data (Form 1)",
+        "description": "Test successful form submission with valid data",
+        "type": "functional",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 0",
+          "Fill all required fields with valid data",
+          "Submit the form",
+          "Verify successful submission"
+        ],
+        "expected_result": "Form submits successfully with confirmation",
+        "test_data": {
+          "q": "Valid Test Data",
+          "otracker": "Valid Test Data",
+          "otracker1": "Valid Test Data",
+          "marketplace": "Valid Test Data",
+          "as-show": "Valid Test Data",
+          "as": "Valid Test Data"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      },
+      {
+        "id": "FUNC_FORM_1_BOUNDARY",
+        "title": "Form Submission - Boundary Values (Form 1)",
+        "description": "Test form with boundary values (max length, special characters)",
+        "type": "functional",
+        "priority": "medium",
+        "steps": [
+          "Navigate to form at index 0",
+          "Fill fields with boundary values (max length, special chars)",
+          "Submit the form",
+          "Verify form handles boundary values correctly"
+        ],
+        "expected_result": "Form processes boundary values appropriately",
+        "test_data": {
+          "q": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker1": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "marketplace": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as-show": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      },
+      {
+        "id": "FUNC_FORM_2_POSITIVE",
+        "title": "Form Submission - Valid Data (Form 2)",
+        "description": "Test successful form submission with valid data",
+        "type": "functional",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 1",
+          "Fill all required fields with valid data",
+          "Submit the form",
+          "Verify successful submission"
+        ],
+        "expected_result": "Form submits successfully with confirmation",
+        "test_data": {
+          "q": "Valid Test Data",
+          "otracker": "Valid Test Data",
+          "otracker1": "Valid Test Data",
+          "marketplace": "Valid Test Data",
+          "as-show": "Valid Test Data",
+          "as": "Valid Test Data"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      },
+      {
+        "id": "FUNC_FORM_2_BOUNDARY",
+        "title": "Form Submission - Boundary Values (Form 2)",
+        "description": "Test form with boundary values (max length, special characters)",
+        "type": "functional",
+        "priority": "medium",
+        "steps": [
+          "Navigate to form at index 1",
+          "Fill fields with boundary values (max length, special chars)",
+          "Submit the form",
+          "Verify form handles boundary values correctly"
+        ],
+        "expected_result": "Form processes boundary values appropriately",
+        "test_data": {
+          "q": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker1": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "marketplace": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as-show": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      },
+      {
+        "id": "FUNC_FORM_3_POSITIVE",
+        "title": "Form Submission - Valid Data (Form 3)",
+        "description": "Test successful form submission with valid data",
+        "type": "functional",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 2",
+          "Fill all required fields with valid data",
+          "Submit the form",
+          "Verify successful submission"
+        ],
+        "expected_result": "Form submits successfully with confirmation",
+        "test_data": {
+          "q": "Valid Test Data",
+          "otracker": "Valid Test Data",
+          "otracker1": "Valid Test Data",
+          "marketplace": "Valid Test Data",
+          "as-show": "Valid Test Data",
+          "as": "Valid Test Data"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      },
+      {
+        "id": "FUNC_FORM_3_BOUNDARY",
+        "title": "Form Submission - Boundary Values (Form 3)",
+        "description": "Test form with boundary values (max length, special characters)",
+        "type": "functional",
+        "priority": "medium",
+        "steps": [
+          "Navigate to form at index 2",
+          "Fill fields with boundary values (max length, special chars)",
+          "Submit the form",
+          "Verify form handles boundary values correctly"
+        ],
+        "expected_result": "Form processes boundary values appropriately",
+        "test_data": {
+          "q": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker1": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "marketplace": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as-show": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      },
+      {
+        "id": "FUNC_FORM_4_POSITIVE",
+        "title": "Form Submission - Valid Data (Form 4)",
+        "description": "Test successful form submission with valid data",
+        "type": "functional",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 3",
+          "Fill all required fields with valid data",
+          "Submit the form",
+          "Verify successful submission"
+        ],
+        "expected_result": "Form submits successfully with confirmation",
+        "test_data": {},
+        "form_details": {
+          "action": "",
+          "method": "GET",
+          "field_count": 0
+        }
+      },
+      {
+        "id": "FUNC_FORM_4_BOUNDARY",
+        "title": "Form Submission - Boundary Values (Form 4)",
+        "description": "Test form with boundary values (max length, special characters)",
+        "type": "functional",
+        "priority": "medium",
+        "steps": [
+          "Navigate to form at index 3",
+          "Fill fields with boundary values (max length, special chars)",
+          "Submit the form",
+          "Verify form handles boundary values correctly"
+        ],
+        "expected_result": "Form processes boundary values appropriately",
+        "test_data": {},
+        "form_details": {
+          "action": "",
+          "method": "GET",
+          "field_count": 0
+        }
+      },
+      {
+        "id": "FUNC_FORM_5_POSITIVE",
+        "title": "Form Submission - Valid Data (Form 5)",
+        "description": "Test successful form submission with valid data",
+        "type": "functional",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 4",
+          "Fill all required fields with valid data",
+          "Submit the form",
+          "Verify successful submission"
+        ],
+        "expected_result": "Form submits successfully with confirmation",
+        "test_data": {
+          "": "Valid Test Data"
+        },
+        "form_details": {
+          "action": "",
+          "method": "GET",
+          "field_count": 1
+        }
+      },
+      {
+        "id": "FUNC_FORM_5_BOUNDARY",
+        "title": "Form Submission - Boundary Values (Form 5)",
+        "description": "Test form with boundary values (max length, special characters)",
+        "type": "functional",
+        "priority": "medium",
+        "steps": [
+          "Navigate to form at index 4",
+          "Fill fields with boundary values (max length, special chars)",
+          "Submit the form",
+          "Verify form handles boundary values correctly"
+        ],
+        "expected_result": "Form processes boundary values appropriately",
+        "test_data": {
+          "": "XXXXXX"
+        },
+        "form_details": {
+          "action": "",
+          "method": "GET",
+          "field_count": 1
+        }
+      },
+      {
+        "id": "FUNC_FORM_6_POSITIVE",
+        "title": "Form Submission - Valid Data (Form 6)",
+        "description": "Test successful form submission with valid data",
+        "type": "functional",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 5",
+          "Fill all required fields with valid data",
+          "Submit the form",
+          "Verify successful submission"
+        ],
+        "expected_result": "Form submits successfully with confirmation",
+        "test_data": {
+          "q": "Valid Test Data",
+          "otracker": "Valid Test Data",
+          "otracker1": "Valid Test Data",
+          "marketplace": "Valid Test Data",
+          "as-show": "Valid Test Data",
+          "as": "Valid Test Data"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      },
+      {
+        "id": "FUNC_FORM_6_BOUNDARY",
+        "title": "Form Submission - Boundary Values (Form 6)",
+        "description": "Test form with boundary values (max length, special characters)",
+        "type": "functional",
+        "priority": "medium",
+        "steps": [
+          "Navigate to form at index 5",
+          "Fill fields with boundary values (max length, special chars)",
+          "Submit the form",
+          "Verify form handles boundary values correctly"
+        ],
+        "expected_result": "Form processes boundary values appropriately",
+        "test_data": {
+          "q": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker1": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "marketplace": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as-show": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      },
+      {
+        "id": "FUNC_FORM_7_POSITIVE",
+        "title": "Form Submission - Valid Data (Form 7)",
+        "description": "Test successful form submission with valid data",
+        "type": "functional",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 6",
+          "Fill all required fields with valid data",
+          "Submit the form",
+          "Verify successful submission"
+        ],
+        "expected_result": "Form submits successfully with confirmation",
+        "test_data": {
+          "q": "Valid Test Data",
+          "otracker": "Valid Test Data",
+          "otracker1": "Valid Test Data",
+          "marketplace": "Valid Test Data",
+          "as-show": "Valid Test Data",
+          "as": "Valid Test Data"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      },
+      {
+        "id": "FUNC_FORM_7_BOUNDARY",
+        "title": "Form Submission - Boundary Values (Form 7)",
+        "description": "Test form with boundary values (max length, special characters)",
+        "type": "functional",
+        "priority": "medium",
+        "steps": [
+          "Navigate to form at index 6",
+          "Fill fields with boundary values (max length, special chars)",
+          "Submit the form",
+          "Verify form handles boundary values correctly"
+        ],
+        "expected_result": "Form processes boundary values appropriately",
+        "test_data": {
+          "q": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "otracker1": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "marketplace": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as-show": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "as": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        },
+        "form_details": {
+          "action": "https://www.flipkart.com/search",
+          "method": "GET",
+          "field_count": 6
+        }
+      }
+    ],
+    "ui": [
+      {
+        "id": "UI_PAGE_LOAD_1",
+        "title": "Page Load Test - Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!",
+        "description": "Verify page loads correctly and displays all elements",
+        "type": "ui",
+        "priority": "high",
+        "steps": [
+          "Navigate to https://www.flipkart.com",
+          "Wait for page to fully load",
+          "Verify page title is correct",
+          "Verify main elements are visible"
+        ],
+        "expected_result": "Page loads successfully with title: Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!",
+        "page_url": "https://www.flipkart.com"
+      },
+      {
+        "id": "UI_INTERACTIVE_2",
+        "title": "Interactive Elements Test - Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!",
+        "description": "Test all interactive elements are functional",
+        "type": "ui",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com",
+          "Locate all interactive elements",
+          "Test button clicks, dropdown selections",
+          "Verify elements respond correctly"
+        ],
+        "expected_result": "All interactive elements function properly",
+        "page_url": "https://www.flipkart.com",
+        "elements_count": 5
+      },
+      {
+        "id": "UI_PAGE_LOAD_3",
+        "title": "Page Load Test - Sony TV - Sony Televisions Online At Flipkart",
+        "description": "Verify page loads correctly and displays all elements",
+        "type": "ui",
+        "priority": "high",
+        "steps": [
+          "Navigate to https://www.flipkart.com/televisions/sony~brand/pr?sid=ckf,czl&otracker=undefined_footer",
+          "Wait for page to fully load",
+          "Verify page title is correct",
+          "Verify main elements are visible"
+        ],
+        "expected_result": "Page loads successfully with title: Sony TV - Sony Televisions Online At Flipkart",
+        "page_url": "https://www.flipkart.com/televisions/sony~brand/pr?sid=ckf,czl&otracker=undefined_footer"
+      },
+      {
+        "id": "UI_INTERACTIVE_4",
+        "title": "Interactive Elements Test - Sony TV - Sony Televisions Online At Flipkart",
+        "description": "Test all interactive elements are functional",
+        "type": "ui",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com/televisions/sony~brand/pr?sid=ckf,czl&otracker=undefined_footer",
+          "Locate all interactive elements",
+          "Test button clicks, dropdown selections",
+          "Verify elements respond correctly"
+        ],
+        "expected_result": "All interactive elements function properly",
+        "page_url": "https://www.flipkart.com/televisions/sony~brand/pr?sid=ckf,czl&otracker=undefined_footer",
+        "elements_count": 35
+      },
+      {
+        "id": "UI_PAGE_LOAD_5",
+        "title": "Page Load Test - Samsung Galaxy S25 Edge 5G ( 256 GB Storage, 12 GB RAM ) Online at Best Price On Flipkart.com",
+        "description": "Verify page loads correctly and displays all elements",
+        "type": "ui",
+        "priority": "high",
+        "steps": [
+          "Navigate to https://www.flipkart.com/samsung-galaxy-s25-edge-5g-titanium-silver-256-gb/p/itm58d92f4e3af14?otracker=undefined_footer",
+          "Wait for page to fully load",
+          "Verify page title is correct",
+          "Verify main elements are visible"
+        ],
+        "expected_result": "Page loads successfully with title: Samsung Galaxy S25 Edge 5G ( 256 GB Storage, 12 GB RAM ) Online at Best Price On Flipkart.com",
+        "page_url": "https://www.flipkart.com/samsung-galaxy-s25-edge-5g-titanium-silver-256-gb/p/itm58d92f4e3af14?otracker=undefined_footer"
+      },
+      {
+        "id": "UI_INTERACTIVE_6",
+        "title": "Interactive Elements Test - Samsung Galaxy S25 Edge 5G ( 256 GB Storage, 12 GB RAM ) Online at Best Price On Flipkart.com",
+        "description": "Test all interactive elements are functional",
+        "type": "ui",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com/samsung-galaxy-s25-edge-5g-titanium-silver-256-gb/p/itm58d92f4e3af14?otracker=undefined_footer",
+          "Locate all interactive elements",
+          "Test button clicks, dropdown selections",
+          "Verify elements respond correctly"
+        ],
+        "expected_result": "All interactive elements function properly",
+        "page_url": "https://www.flipkart.com/samsung-galaxy-s25-edge-5g-titanium-silver-256-gb/p/itm58d92f4e3af14?otracker=undefined_footer",
+        "elements_count": 15
+      },
+      {
+        "id": "UI_PAGE_LOAD_7",
+        "title": "Page Load Test - Tops Starts Rs.102 Online | Free Shipping",
+        "description": "Verify page loads correctly and displays all elements",
+        "type": "ui",
+        "priority": "high",
+        "steps": [
+          "Navigate to https://www.flipkart.com/womens-tops/pr?sid=clo,ash,ohw,36j&otracker=undefined_footer",
+          "Wait for page to fully load",
+          "Verify page title is correct",
+          "Verify main elements are visible"
+        ],
+        "expected_result": "Page loads successfully with title: Tops Starts Rs.102 Online | Free Shipping",
+        "page_url": "https://www.flipkart.com/womens-tops/pr?sid=clo,ash,ohw,36j&otracker=undefined_footer"
+      },
+      {
+        "id": "UI_INTERACTIVE_8",
+        "title": "Interactive Elements Test - Tops Starts Rs.102 Online | Free Shipping",
+        "description": "Test all interactive elements are functional",
+        "type": "ui",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com/womens-tops/pr?sid=clo,ash,ohw,36j&otracker=undefined_footer",
+          "Locate all interactive elements",
+          "Test button clicks, dropdown selections",
+          "Verify elements respond correctly"
+        ],
+        "expected_result": "All interactive elements function properly",
+        "page_url": "https://www.flipkart.com/womens-tops/pr?sid=clo,ash,ohw,36j&otracker=undefined_footer",
+        "elements_count": 8
+      },
+      {
+        "id": "UI_PAGE_LOAD_9",
+        "title": "Page Load Test - 4g Mobile Phones: Online at Best Prices and Offers in India 31-Aug-25",
+        "description": "Verify page loads correctly and displays all elements",
+        "type": "ui",
+        "priority": "high",
+        "steps": [
+          "Navigate to https://www.flipkart.com/4g-mobile-phones-store?otracker=undefined_footer",
+          "Wait for page to fully load",
+          "Verify page title is correct",
+          "Verify main elements are visible"
+        ],
+        "expected_result": "Page loads successfully with title: 4g Mobile Phones: Online at Best Prices and Offers in India 31-Aug-25",
+        "page_url": "https://www.flipkart.com/4g-mobile-phones-store?otracker=undefined_footer"
+      },
+      {
+        "id": "UI_INTERACTIVE_10",
+        "title": "Interactive Elements Test - 4g Mobile Phones: Online at Best Prices and Offers in India 31-Aug-25",
+        "description": "Test all interactive elements are functional",
+        "type": "ui",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com/4g-mobile-phones-store?otracker=undefined_footer",
+          "Locate all interactive elements",
+          "Test button clicks, dropdown selections",
+          "Verify elements respond correctly"
+        ],
+        "expected_result": "All interactive elements function properly",
+        "page_url": "https://www.flipkart.com/4g-mobile-phones-store?otracker=undefined_footer",
+        "elements_count": 1
+      }
+    ],
+    "api": [
+      {
+        "id": "API_AVAILABILITY_1",
+        "title": "API Endpoint Availability - https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json",
+        "description": "Verify API endpoint is accessible and responds",
+        "type": "api",
+        "priority": "high",
+        "steps": [
+          "Send GET request to https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json",
+          "Check response status code",
+          "Verify response format",
+          "Check response time"
+        ],
+        "expected_result": "API endpoint responds with valid status code",
+        "endpoint": "https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json",
+        "method": "GET"
+      },
+      {
+        "id": "API_RESPONSE_1",
+        "title": "API Response Validation - https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json",
+        "description": "Validate API response structure and data types",
+        "type": "api",
+        "priority": "medium",
+        "steps": [
+          "Send request to https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json",
+          "Parse response JSON",
+          "Validate response schema",
+          "Check data types and required fields"
+        ],
+        "expected_result": "API response has valid structure and data types",
+        "endpoint": "https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json",
+        "method": "GET"
+      },
+      {
+        "id": "API_AVAILABILITY_2",
+        "title": "API Endpoint Availability - https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch",
+        "description": "Verify API endpoint is accessible and responds",
+        "type": "api",
+        "priority": "high",
+        "steps": [
+          "Send GET request to https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch",
+          "Check response status code",
+          "Verify response format",
+          "Check response time"
+        ],
+        "expected_result": "API endpoint responds with valid status code",
+        "endpoint": "https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch",
+        "method": "GET"
+      },
+      {
+        "id": "API_RESPONSE_2",
+        "title": "API Response Validation - https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch",
+        "description": "Validate API response structure and data types",
+        "type": "api",
+        "priority": "medium",
+        "steps": [
+          "Send request to https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch",
+          "Parse response JSON",
+          "Validate response schema",
+          "Check data types and required fields"
+        ],
+        "expected_result": "API response has valid structure and data types",
+        "endpoint": "https://pla-tk.flipkart.net/mapi/v1/tracker/eventBatch",
+        "method": "GET"
+      },
+      {
+        "id": "API_AVAILABILITY_3",
+        "title": "API Endpoint Availability - https://httpbin.org/spec.json",
+        "description": "Verify API endpoint is accessible and responds",
+        "type": "api",
+        "priority": "high",
+        "steps": [
+          "Send GET request to https://httpbin.org/spec.json",
+          "Check response status code",
+          "Verify response format",
+          "Check response time"
+        ],
+        "expected_result": "API endpoint responds with valid status code",
+        "endpoint": "https://httpbin.org/spec.json",
+        "method": "GET"
+      },
+      {
+        "id": "API_RESPONSE_3",
+        "title": "API Response Validation - https://httpbin.org/spec.json",
+        "description": "Validate API response structure and data types",
+        "type": "api",
+        "priority": "medium",
+        "steps": [
+          "Send request to https://httpbin.org/spec.json",
+          "Parse response JSON",
+          "Validate response schema",
+          "Check data types and required fields"
+        ],
+        "expected_result": "API response has valid structure and data types",
+        "endpoint": "https://httpbin.org/spec.json",
+        "method": "GET"
+      },
+      {
+        "id": "API_AVAILABILITY_4",
+        "title": "API Endpoint Availability - https://1.rome.api.flipkart.com/api/1/connekt/push/callback",
+        "description": "Verify API endpoint is accessible and responds",
+        "type": "api",
+        "priority": "high",
+        "steps": [
+          "Send GET request to https://1.rome.api.flipkart.com/api/1/connekt/push/callback",
+          "Check response status code",
+          "Verify response format",
+          "Check response time"
+        ],
+        "expected_result": "API endpoint responds with valid status code",
+        "endpoint": "https://1.rome.api.flipkart.com/api/1/connekt/push/callback",
+        "method": "GET"
+      },
+      {
+        "id": "API_RESPONSE_4",
+        "title": "API Response Validation - https://1.rome.api.flipkart.com/api/1/connekt/push/callback",
+        "description": "Validate API response structure and data types",
+        "type": "api",
+        "priority": "medium",
+        "steps": [
+          "Send request to https://1.rome.api.flipkart.com/api/1/connekt/push/callback",
+          "Parse response JSON",
+          "Validate response schema",
+          "Check data types and required fields"
+        ],
+        "expected_result": "API response has valid structure and data types",
+        "endpoint": "https://1.rome.api.flipkart.com/api/1/connekt/push/callback",
+        "method": "GET"
+      }
+    ],
+    "security": [
+      {
+        "id": "SEC_XSS_FORM_1",
+        "title": "XSS Prevention Test - Form 1",
+        "description": "Test form protection against XSS attacks",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 0",
+          "Input XSS payloads in text fields",
+          "Submit the form",
+          "Verify XSS payloads are properly escaped"
+        ],
+        "expected_result": "Form properly escapes or rejects XSS payloads",
+        "test_data": {
+          "xss_payloads": [
+            "<script>alert('XSS')</script>",
+            "javascript:alert('XSS')",
+            "<img src=x onerror=alert('XSS')>"
+          ]
+        }
+      },
+      {
+        "id": "SEC_XSS_FORM_2",
+        "title": "XSS Prevention Test - Form 2",
+        "description": "Test form protection against XSS attacks",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 1",
+          "Input XSS payloads in text fields",
+          "Submit the form",
+          "Verify XSS payloads are properly escaped"
+        ],
+        "expected_result": "Form properly escapes or rejects XSS payloads",
+        "test_data": {
+          "xss_payloads": [
+            "<script>alert('XSS')</script>",
+            "javascript:alert('XSS')",
+            "<img src=x onerror=alert('XSS')>"
+          ]
+        }
+      },
+      {
+        "id": "SEC_XSS_FORM_3",
+        "title": "XSS Prevention Test - Form 3",
+        "description": "Test form protection against XSS attacks",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 2",
+          "Input XSS payloads in text fields",
+          "Submit the form",
+          "Verify XSS payloads are properly escaped"
+        ],
+        "expected_result": "Form properly escapes or rejects XSS payloads",
+        "test_data": {
+          "xss_payloads": [
+            "<script>alert('XSS')</script>",
+            "javascript:alert('XSS')",
+            "<img src=x onerror=alert('XSS')>"
+          ]
+        }
+      },
+      {
+        "id": "SEC_XSS_FORM_4",
+        "title": "XSS Prevention Test - Form 4",
+        "description": "Test form protection against XSS attacks",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 3",
+          "Input XSS payloads in text fields",
+          "Submit the form",
+          "Verify XSS payloads are properly escaped"
+        ],
+        "expected_result": "Form properly escapes or rejects XSS payloads",
+        "test_data": {
+          "xss_payloads": [
+            "<script>alert('XSS')</script>",
+            "javascript:alert('XSS')",
+            "<img src=x onerror=alert('XSS')>"
+          ]
+        }
+      },
+      {
+        "id": "SEC_XSS_FORM_5",
+        "title": "XSS Prevention Test - Form 5",
+        "description": "Test form protection against XSS attacks",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 4",
+          "Input XSS payloads in text fields",
+          "Submit the form",
+          "Verify XSS payloads are properly escaped"
+        ],
+        "expected_result": "Form properly escapes or rejects XSS payloads",
+        "test_data": {
+          "xss_payloads": [
+            "<script>alert('XSS')</script>",
+            "javascript:alert('XSS')",
+            "<img src=x onerror=alert('XSS')>"
+          ]
+        }
+      },
+      {
+        "id": "SEC_XSS_FORM_6",
+        "title": "XSS Prevention Test - Form 6",
+        "description": "Test form protection against XSS attacks",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 5",
+          "Input XSS payloads in text fields",
+          "Submit the form",
+          "Verify XSS payloads are properly escaped"
+        ],
+        "expected_result": "Form properly escapes or rejects XSS payloads",
+        "test_data": {
+          "xss_payloads": [
+            "<script>alert('XSS')</script>",
+            "javascript:alert('XSS')",
+            "<img src=x onerror=alert('XSS')>"
+          ]
+        }
+      },
+      {
+        "id": "SEC_XSS_FORM_7",
+        "title": "XSS Prevention Test - Form 7",
+        "description": "Test form protection against XSS attacks",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 6",
+          "Input XSS payloads in text fields",
+          "Submit the form",
+          "Verify XSS payloads are properly escaped"
+        ],
+        "expected_result": "Form properly escapes or rejects XSS payloads",
+        "test_data": {
+          "xss_payloads": [
+            "<script>alert('XSS')</script>",
+            "javascript:alert('XSS')",
+            "<img src=x onerror=alert('XSS')>"
+          ]
+        }
+      },
+      {
+        "id": "SEC_SQLi_FORM_1",
+        "title": "SQL Injection Test - Form 1",
+        "description": "Test form protection against SQL injection",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 0",
+          "Input SQL injection payloads",
+          "Submit the form",
+          "Verify application doesn't expose database errors"
+        ],
+        "expected_result": "Form properly sanitizes SQL injection attempts",
+        "test_data": {
+          "sql_payloads": [
+            "' OR '1'='1",
+            "'; DROP TABLE users; --",
+            "' UNION SELECT * FROM users --"
+          ]
+        }
+      },
+      {
+        "id": "SEC_SQLi_FORM_2",
+        "title": "SQL Injection Test - Form 2",
+        "description": "Test form protection against SQL injection",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 1",
+          "Input SQL injection payloads",
+          "Submit the form",
+          "Verify application doesn't expose database errors"
+        ],
+        "expected_result": "Form properly sanitizes SQL injection attempts",
+        "test_data": {
+          "sql_payloads": [
+            "' OR '1'='1",
+            "'; DROP TABLE users; --",
+            "' UNION SELECT * FROM users --"
+          ]
+        }
+      },
+      {
+        "id": "SEC_SQLi_FORM_3",
+        "title": "SQL Injection Test - Form 3",
+        "description": "Test form protection against SQL injection",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 2",
+          "Input SQL injection payloads",
+          "Submit the form",
+          "Verify application doesn't expose database errors"
+        ],
+        "expected_result": "Form properly sanitizes SQL injection attempts",
+        "test_data": {
+          "sql_payloads": [
+            "' OR '1'='1",
+            "'; DROP TABLE users; --",
+            "' UNION SELECT * FROM users --"
+          ]
+        }
+      },
+      {
+        "id": "SEC_SQLi_FORM_5",
+        "title": "SQL Injection Test - Form 5",
+        "description": "Test form protection against SQL injection",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 4",
+          "Input SQL injection payloads",
+          "Submit the form",
+          "Verify application doesn't expose database errors"
+        ],
+        "expected_result": "Form properly sanitizes SQL injection attempts",
+        "test_data": {
+          "sql_payloads": [
+            "' OR '1'='1",
+            "'; DROP TABLE users; --",
+            "' UNION SELECT * FROM users --"
+          ]
+        }
+      },
+      {
+        "id": "SEC_SQLi_FORM_6",
+        "title": "SQL Injection Test - Form 6",
+        "description": "Test form protection against SQL injection",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 5",
+          "Input SQL injection payloads",
+          "Submit the form",
+          "Verify application doesn't expose database errors"
+        ],
+        "expected_result": "Form properly sanitizes SQL injection attempts",
+        "test_data": {
+          "sql_payloads": [
+            "' OR '1'='1",
+            "'; DROP TABLE users; --",
+            "' UNION SELECT * FROM users --"
+          ]
+        }
+      },
+      {
+        "id": "SEC_SQLi_FORM_7",
+        "title": "SQL Injection Test - Form 7",
+        "description": "Test form protection against SQL injection",
+        "type": "security",
+        "priority": "high",
+        "steps": [
+          "Navigate to form at index 6",
+          "Input SQL injection payloads",
+          "Submit the form",
+          "Verify application doesn't expose database errors"
+        ],
+        "expected_result": "Form properly sanitizes SQL injection attempts",
+        "test_data": {
+          "sql_payloads": [
+            "' OR '1'='1",
+            "'; DROP TABLE users; --",
+            "' UNION SELECT * FROM users --"
+          ]
+        }
+      }
+    ],
+    "performance": [
+      {
+        "id": "PERF_LOAD_1",
+        "title": "Page Load Performance - Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More. Best Offers!",
+        "description": "Measure page load performance metrics",
+        "type": "performance",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com",
+          "Measure time to first byte (TTFB)",
+          "Measure first contentful paint (FCP)",
+          "Measure largest contentful paint (LCP)",
+          "Measure cumulative layout shift (CLS)"
+        ],
+        "expected_result": "Page loads within acceptable performance thresholds",
+        "page_url": "https://www.flipkart.com",
+        "performance_thresholds": {
+          "ttfb": "< 200ms",
+          "fcp": "< 1.8s",
+          "lcp": "< 2.5s",
+          "cls": "< 0.1"
+        }
+      },
+      {
+        "id": "PERF_LOAD_2",
+        "title": "Page Load Performance - Sony TV - Sony Televisions Online At Flipkart",
+        "description": "Measure page load performance metrics",
+        "type": "performance",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com/televisions/sony~brand/pr?sid=ckf,czl&otracker=undefined_footer",
+          "Measure time to first byte (TTFB)",
+          "Measure first contentful paint (FCP)",
+          "Measure largest contentful paint (LCP)",
+          "Measure cumulative layout shift (CLS)"
+        ],
+        "expected_result": "Page loads within acceptable performance thresholds",
+        "page_url": "https://www.flipkart.com/televisions/sony~brand/pr?sid=ckf,czl&otracker=undefined_footer",
+        "performance_thresholds": {
+          "ttfb": "< 200ms",
+          "fcp": "< 1.8s",
+          "lcp": "< 2.5s",
+          "cls": "< 0.1"
+        }
+      },
+      {
+        "id": "PERF_LOAD_3",
+        "title": "Page Load Performance - Samsung Galaxy S25 Edge 5G ( 256 GB Storage, 12 GB RAM ) Online at Best Price On Flipkart.com",
+        "description": "Measure page load performance metrics",
+        "type": "performance",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com/samsung-galaxy-s25-edge-5g-titanium-silver-256-gb/p/itm58d92f4e3af14?otracker=undefined_footer",
+          "Measure time to first byte (TTFB)",
+          "Measure first contentful paint (FCP)",
+          "Measure largest contentful paint (LCP)",
+          "Measure cumulative layout shift (CLS)"
+        ],
+        "expected_result": "Page loads within acceptable performance thresholds",
+        "page_url": "https://www.flipkart.com/samsung-galaxy-s25-edge-5g-titanium-silver-256-gb/p/itm58d92f4e3af14?otracker=undefined_footer",
+        "performance_thresholds": {
+          "ttfb": "< 200ms",
+          "fcp": "< 1.8s",
+          "lcp": "< 2.5s",
+          "cls": "< 0.1"
+        }
+      },
+      {
+        "id": "PERF_LOAD_4",
+        "title": "Page Load Performance - Tops Starts Rs.102 Online | Free Shipping",
+        "description": "Measure page load performance metrics",
+        "type": "performance",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com/womens-tops/pr?sid=clo,ash,ohw,36j&otracker=undefined_footer",
+          "Measure time to first byte (TTFB)",
+          "Measure first contentful paint (FCP)",
+          "Measure largest contentful paint (LCP)",
+          "Measure cumulative layout shift (CLS)"
+        ],
+        "expected_result": "Page loads within acceptable performance thresholds",
+        "page_url": "https://www.flipkart.com/womens-tops/pr?sid=clo,ash,ohw,36j&otracker=undefined_footer",
+        "performance_thresholds": {
+          "ttfb": "< 200ms",
+          "fcp": "< 1.8s",
+          "lcp": "< 2.5s",
+          "cls": "< 0.1"
+        }
+      },
+      {
+        "id": "PERF_LOAD_5",
+        "title": "Page Load Performance - 4g Mobile Phones: Online at Best Prices and Offers in India 31-Aug-25",
+        "description": "Measure page load performance metrics",
+        "type": "performance",
+        "priority": "medium",
+        "steps": [
+          "Navigate to https://www.flipkart.com/4g-mobile-phones-store?otracker=undefined_footer",
+          "Measure time to first byte (TTFB)",
+          "Measure first contentful paint (FCP)",
+          "Measure largest contentful paint (LCP)",
+          "Measure cumulative layout shift (CLS)"
+        ],
+        "expected_result": "Page loads within acceptable performance thresholds",
+        "page_url": "https://www.flipkart.com/4g-mobile-phones-store?otracker=undefined_footer",
+        "performance_thresholds": {
+          "ttfb": "< 200ms",
+          "fcp": "< 1.8s",
+          "lcp": "< 2.5s",
+          "cls": "< 0.1"
+        }
+      }
+    ]
+  },
+  "total_test_cases": 50,
+  "execution_estimates": {}
+}
